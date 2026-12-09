@@ -50,7 +50,7 @@ graph TD
         Engine((AppScan DAST<br>Execution Engine))
     end
 
-    Target -.->|Live API Traffic| Salt
+    Target -.->|API Traffic| Salt
     OAS -.->|1. GET OpenAPI Specification| Node
 
     Node -->|2. Authenticate| ASoC_Auth
